@@ -1,0 +1,98 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{heading}{HTML}{164557}
+\hypersetup{pdftitle={Predicting PAM50 subtypes with LASSO}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.08}
+\pagestyle{empty}
+\newcommand{\reportsection}[1]{\par\medskip\textcolor{heading}{\large\bfseries #1}\par\nopagebreak}
+
+\begin{document}
+
+{\small\sffamily\bfseries\textcolor{heading}{BIOSTAT 707 \enspace / \enspace METABRIC ANALYSIS}}\par
+{\LARGE\bfseries Predicting PAM50 subtypes with LASSO}\par
+
+The analysis used microarray expression from 1,756 METABRIC patients across five
+PAM50 subtypes. All models used the same five stratified outer folds, giving one
+held-out prediction per patient. Accuracy weights patients equally. Balanced
+accuracy averages the five subtype recalls, giving each subtype equal weight.
+
+\reportsection{Performance with recorded labels}
+Both methods used L1-penalized multinomial logistic regression. Original LASSO
+screened to 250 genes by a training-only ANOVA and tuned the penalty within each
+outer training set. PCA + LASSO fit PCA to all eligible genes within each training
+split and tuned the number of retained PCs and the penalty using four inner folds.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Model & Active genes per fold & Accuracy & Balanced accuracy \\
+\midrule
+Majority class (Luminal A) & 0 & 39.86\% & 20.00\% \\
+Original LASSO ($\leq 10$ genes) & 8--9 & 56.8\% & 39.9\% \\
+Original LASSO ($\leq 25$ genes) & 18--24 & 66.5\% & 48.1\% \\
+Original LASSO ($\leq 50$ genes) & 40--46 & 75.06\% & 61.56\% \\
+PCA + LASSO (nested tuning) & --- & 81.32\% & 76.42\% \\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The 50-gene cap performed best among the three tested caps. Its gene panel varied
+by fold. It recovered only
+5 of 148 Normal-like cases (3.4\% recall), with 131 assigned to Luminal A.
+Temperature scaling lowered its held-out multiclass Brier score from 0.390 to
+0.353 while preserving the predicted classes. Compared with this gene model,
+nested PCA + LASSO gained 6.3 percentage points in accuracy and 14.9 in balanced
+accuracy, indicating better average recall across subtypes. The PCA used expression
+from 20,385 genes in each outer fit, so it compresses the model inputs while retaining
+the need for a broad expression profile.
+
+\reportsection{Negative controls with shuffled labels}
+Each of 40 repeats permuted labels within the fixed outer folds to preserve their
+class counts. Both models used the same permutations for refitting and held-out
+scoring. Original LASSO repeated gene screening and penalty tuning. PCA + LASSO
+refit the classifier at 80 PCs and $C=0.40$, the pair selected by five-fold log loss
+from 65 configurations (20, 40, 60, 80, or 100 PCs crossed with 13 values of $C$).
+The minimum log loss was 0.4586, close to 0.4587 for 100 PCs at the same $C$.
+
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Metric and model & Recorded & Shuffle mean & Central 95\% of shuffles & Drop (pp) \\
+\midrule
+Accuracy, original LASSO & 75.06\% & 39.75\% & 39.23--39.87\% & 35.31 \\
+Accuracy, PCA + LASSO & 81.55\% & 36.76\% & 35.41--38.05\% & 44.79 \\
+Balanced accuracy, original & 61.56\% & 19.97\% & 19.74--20.07\% & 41.59 \\
+Balanced accuracy, PCA & 76.76\% & 20.02\% & 18.87--21.00\% & 56.74 \\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+Accuracy fell in every outer fold for both models. Balanced accuracy near 20\%
+after shuffling is consistent with chance-level performance across five classes.
+Ordinary accuracy is sensitive to class imbalance, with Luminal A alone accounting
+for 39.86\% of patients.
+The drops show that both models rely on the association between expression and the
+recorded labels. Drops are in percentage points (pp).
+
+The 81.55\% score is for the fixed PCA pair selected on this cohort and may benefit
+from that selection. The 81.32\%
+score estimates the procedure that reselected the pair within each outer training
+set. Both analyses assess agreement with expression-derived labels within METABRIC.
+Performance in an independent cohort or on a different assay remains untested.
+
+\vfill
+{\footnotesize\textbf{Source notebooks} (in \texttt{daniel\_experimental})\par
+\nolinkurl{PAM50_LASSO_METABRIC.ipynb},
+\nolinkurl{PAM50_PCA_LASSO_METABRIC.ipynb}, and\par
+\nolinkurl{PAM50_LASSO_METABRIC_negative_controls.ipynb}.\par}
+
+\end{document}
