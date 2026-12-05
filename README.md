@@ -24,7 +24,7 @@ The notebooks use METABRIC data obtained separately from cBioPortal.
 | File | What it does |
 | --- | --- |
 | [SS_707_exploratory_PCA_kmeans_20PCs.ipynb](SS_707_exploratory_PCA_kmeans_20PCs.ipynb) | Joins clinical, mutation, and expression data, examines missingness, and runs PCA and k-means with 20 principal components. It also checks k-means stability across subsamples. |
-| Sydney Final Project Description of Code and Main Findings.pdf | Gives setup instructions and summarizes the exploratory analysis, gene filtering, PCA, and k-means findings. |
+| [Sydney Final Project Description of Code and Main Findings.pdf](Sydney%20Final%20Project%20Description%20of%20Code%20and%20Main%20Findings.pdf) | Gives setup instructions and summarizes the exploratory analysis, gene filtering, PCA, and k-means findings. |
 
 ### Clustering
 
