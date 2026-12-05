@@ -14,7 +14,7 @@ Our goal is to test whether unsupervised clustering of METABRIC gene expression 
 | File | What it does |
 | --- | --- |
 | [README.md](README.md) | Introduces the project, lists team roles, and explains where to find each analysis. |
-| Analysis Plan.pdf | Outlines the research aims, METABRIC data sources, and planned clustering, stability, and prediction methods. |
+| [Analysis Plan.pdf](Analysis%20Plan.pdf) | Outlines the research aims, METABRIC data sources, and planned clustering, stability, and prediction methods. |
 | [daniel/AI_USE_STATEMENT.md](daniel/AI_USE_STATEMENT.md) | Describes how Codex assisted with Yaoyang (Daniel)’s analyses, figures, and write-up. |
 
 ### Dataset and exploratory analysis
@@ -63,5 +63,5 @@ Yaoyang (Daniel): PCA–k-means sensitivity and stability, negative controls for
 
 All: Decisions on genes, k range and label  classes; discussion and limitations; fresh-clone test with a README that gives the commands and run time; review code, final presentation
 
-For more information, please see our comprehensive doc titled [METABRIC_Subtypes.pdf](METABRIC_Subtypes.pdf), thanks! :)
+For more information, please see our comprehensive doc titled [Analysis Plan.pdf](Analysis%20Plan.pdf), thanks! :)
 
