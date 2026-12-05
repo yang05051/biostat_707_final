@@ -5,7 +5,7 @@ Final project for BIOSTAT 707.
 By: Sydney Shimizu (sydney.shimizu@duke.edu), Tirzah Asir (tirzah.asir@duke.edu), Ahmed Hussain (ahmed.hussain1@duke.edu), and Yaoyang Li (yaoyang.li@duke.edu)
 
 ## Goals
-Our goal is to test whether unsupervised clustering of METABRIC gene expression recovers the PAM50 breast cancer subtypes, whether those clusters are stable under resampling, and how well regularized and tree-based models predict the subtype from a small gene set.
+Our goal is to test whether unsupervised clustering of METABRIC gene expression recovers the PAM50 breast cancer subtypes, whether those clusters are stable under resampling, and how well regularized models predict the subtype from a small gene set.
 
 ## Repository file guide
 
@@ -52,13 +52,13 @@ The notebooks use METABRIC data obtained separately from cBioPortal.
 | [LASSO Report/PAM50_LASSO_Report.tex](LASSO%20Report/PAM50_LASSO_Report.tex) | Provides the editable LaTeX source for the LASSO report. |
 
 ## Roles
-Sydney: Missingness plots and exploratory analysis, PCA, and k-means clustering
+Sydney: Missingness plots and exploratory analysis, PCA, and k-means clustering, and writing up sections on each.
 
-Ahmed: Negative controls and sensitivity runs; lasso model and its calibration. Write up sections on calibration, evaluation of lasso model Brier Score
+Ahmed: Clustering evaluation. Write up sections on clustering evaluations.
 
 Tirzah: Hierarchical clustering, comparison of clusters with PAM50, and writing up sections on hierarchical clustering
 
-Yaoyang: Stability by resampling; random forest, baselines and discrimination. Write up on random forest, baselines and discriminations.
+Yaoyang: Stability by resampling; LASSO model and negative controls. Write up on LASSO, baselines and discriminations.
 
 All: Decisions on genes, k range and label  classes; discussion and limitations; fresh-clone test with a README that gives the commands and run time; review code, final presentation
 
