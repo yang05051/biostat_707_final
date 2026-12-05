@@ -54,7 +54,7 @@ The notebooks use METABRIC data obtained separately from cBioPortal.
 ## Roles
 Sydney: Missingness plots and exploratory analysis, PCA, and k-means clustering, and writing up sections on each.
 
-Ahmed: Clustering evaluation. Write up sections on clustering evaluations.
+Ahmed: Clustering evaluation. Write up sections on clustering evaluation, calibration, evaluation of the LASSO model, and Brier score.
 
 Tirzah: Hierarchical clustering, comparison of clusters with PAM50, and writing up sections on hierarchical clustering
 
