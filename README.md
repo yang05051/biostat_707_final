@@ -14,7 +14,7 @@ Our goal is to test whether unsupervised clustering of METABRIC gene expression 
 | File | What it does |
 | --- | --- |
 | [README.md](README.md) | Introduces the project, lists team roles, and explains where to find each analysis. |
-| [Analysis Plan.pdf] | Outlines the research aims, METABRIC data sources, and planned clustering, stability, and prediction methods. |
+| Analysis Plan.pdf | Outlines the research aims, METABRIC data sources, and planned clustering, stability, and prediction methods. |
 
 ### Dataset and exploratory analysis
 
