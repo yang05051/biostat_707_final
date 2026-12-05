@@ -56,7 +56,7 @@ Sydney: Missingness plots and exploratory analysis, PCA, and k-means clustering
 
 Ahmed: Negative controls and sensitivity runs; lasso model and its calibration. Write up sections on calibration, evaluation of lasso model Brier Score
 
-Tirzah: Hierarchical clustering, comparison of clusters with PAM50, random forest model, writing up sections on hierarchical clustering, stability, the forest and the baselines
+Tirzah: Hierarchical clustering, comparison of clusters with PAM50, and writing up sections on hierarchical clustering
 
 Yaoyang: Stability by resampling; random forest, baselines and discrimination. Write up on random forest, baselines and discriminations.
 
