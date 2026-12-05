@@ -2,7 +2,7 @@
 Final project for BIOSTAT 707. 
 
 # Health Data Project
-By: Sydney Shimizu (sydney.shimizu@duke.edu), Tirzah Asir (tirzah.asir@duke.edu), Ahmed Hussain (ahmed.hussain1@duke.edu), and Yaoyang Li (yaoyang.li@duke.edu)
+By: Sydney Shimizu (sydney.shimizu@duke.edu), Tirzah Asir (tirzah.asir@duke.edu), Ahmed Hussain (ahmed.hussain1@duke.edu), and Yaoyang (Daniel) Li (yaoyang.li@duke.edu)
 
 ## Goals
 Our goal is to test whether unsupervised clustering of METABRIC gene expression recovers the PAM50 breast cancer subtypes, whether those clusters are stable under resampling, and how well regularized models predict the subtype from a small gene set.
@@ -15,6 +15,7 @@ Our goal is to test whether unsupervised clustering of METABRIC gene expression 
 | --- | --- |
 | [README.md](README.md) | Introduces the project, lists team roles, and explains where to find each analysis. |
 | Analysis Plan.pdf | Outlines the research aims, METABRIC data sources, and planned clustering, stability, and prediction methods. |
+| [daniel/AI_USE_STATEMENT.md](daniel/AI_USE_STATEMENT.md) | Describes how Codex assisted with Yaoyang (Daniel)’s analyses, figures, and write-up. |
 
 ### Dataset and exploratory analysis
 
@@ -58,7 +59,7 @@ Ahmed: Clustering evaluation. Write up sections on clustering evaluation, calibr
 
 Tirzah: Hierarchical clustering, comparison of clusters with PAM50, and writing up sections on hierarchical clustering
 
-Yaoyang: Stability by resampling; LASSO model and negative controls. Write up on LASSO, baselines and discriminations.
+Yaoyang (Daniel): PCA–k-means sensitivity and stability, negative controls for k-means and Ward clustering, and PAM50 prediction with gene-based and PCA-based LASSO, including label-shuffle controls.
 
 All: Decisions on genes, k range and label  classes; discussion and limitations; fresh-clone test with a README that gives the commands and run time; review code, final presentation
 
