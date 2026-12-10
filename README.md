@@ -32,7 +32,7 @@ The notebooks use METABRIC data obtained separately from cBioPortal.
 | --- | --- |
 | [Ward Clustering and comparison to PAM50.ipynb](Ward%20Clustering%20and%20comparison%20to%20PAM50.ipynb) | Applies Ward hierarchical clustering to 20 principal components and compares cluster membership with PAM50 subtype labels. |
 | [daniel/PCA_KMeans_METABRIC_grid.ipynb](daniel/PCA_KMeans_METABRIC_grid.ipynb) | Varies the number of principal components and k-means clusters, then measures cluster separation, agreement with PAM50, and stability across subsamples. |
-| [ari_nmi_stability.ipynb](ari_nmi_stability.ipynb) | Scores Ward and k-means clusters (k = 2–10, on 20 principal components) for separation (silhouette) and agreement with PAM50 (ARI, NMI), then checks stability across 80% subsamples and alternative gene lists. Also draws the subtype-by-cluster heatmaps and the score table. |
+| [ari_nmi_stability.ipynb](ahmed/ari_nmi_stability.ipynb) | Scores Ward and k-means clusters (k = 2–10, on 20 principal components) for separation (silhouette) and agreement with PAM50 (ARI, NMI), then checks stability across 80% subsamples and alternative gene lists. Also draws the subtype-by-cluster heatmaps and the score table. |
 
 ### Stability and clustering negative controls
 
@@ -56,7 +56,7 @@ The notebooks use METABRIC data obtained separately from cBioPortal.
 ## Roles
 Sydney: Missingness plots and exploratory analysis, PCA, and k-means clustering, and writing up sections on each.
 
-Ahmed: Clustering evaluation: silhouette, ARI and NMI for Ward and k-means (k = 2–10, on 20 PCs), stability over 50 reruns on 80% of patients, gene-list sensitivity, and the PAM50 heatmaps and score table. Write up sections on clustering evaluation.
+Ahmed: Clustering evaluation: silhouette, ARI and NMI for Ward and k-means (k = 2–10, on 20 PCs), stability over 50 reruns on 80% of patients, and the PAM50 heatmaps and score table. Write up sections on clustering evaluation.
 
 Tirzah: Hierarchical clustering, comparison of clusters with PAM50, and writing up sections on hierarchical clustering
 
